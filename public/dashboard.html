@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard · Meridian Bank</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="header"></header>
+
+  <main class="wrap">
+    <h1 id="welcome">Hello</h1>
+
+    <section class="balance-card">
+      <div>
+        <div class="label">Available balance</div>
+        <div class="balance" id="balance">–</div>
+      </div>
+      <div>
+        <div class="label">Account number</div>
+        <div>
+          <span class="acct-number" id="acct-number">–</span>
+          <button class="ghost" id="copy">Copy</button>
+        </div>
+        <span class="status" id="status"></span>
+      </div>
+    </section>
+
+    <p class="banner" id="frozen-banner" hidden>
+      Your account is frozen. You can't make transactions. Please contact the bank.
+    </p>
+
+    <section class="card">
+      <div class="tabs">
+        <button class="tab active" data-tab="deposit">Deposit</button>
+        <button class="tab" data-tab="withdraw">Withdraw</button>
+        <button class="tab" data-tab="transfer">Transfer</button>
+      </div>
+
+      <form id="deposit-form" class="panel">
+        <label for="deposit-amount">Amount (₹)</label>
+        <input type="text" id="deposit-amount" inputmode="decimal" placeholder="500.00" />
+        <button type="submit">Deposit</button>
+      </form>
+
+      <form id="withdraw-form" class="panel" hidden>
+        <label for="withdraw-amount">Amount (₹)</label>
+        <input type="text" id="withdraw-amount" inputmode="decimal" placeholder="200.00" />
+        <button type="submit">Withdraw</button>
+      </form>
+
+      <form id="transfer-form" class="panel" hidden>
+        <label for="to-account">Recipient account number</label>
+        <input type="text" id="to-account" inputmode="numeric" maxlength="10" placeholder="10 digits" />
+        <label for="transfer-amount">Amount (₹)</label>
+        <input type="text" id="transfer-amount" inputmode="decimal" placeholder="250.00" />
+        <label for="transfer-note">Note (optional)</label>
+        <input type="text" id="transfer-note" maxlength="100" />
+        <button type="submit">Send money</button>
+      </form>
+
+      <p class="msg" id="msg" role="status"></p>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Recent activity</h2>
+        <a href="history.html">View all</a>
+      </div>
+      <div id="recent"></div>
+    </section>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

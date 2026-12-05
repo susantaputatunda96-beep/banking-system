@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Settings · Meridian Bank</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="header"></header>
+
+  <main class="wrap narrow">
+    <h1>Settings</h1>
+
+    <section class="card">
+      <h2>Your details</h2>
+      <p><strong id="name"></strong><br /><span id="email"></span></p>
+      <p>Account number: <strong id="acct"></strong></p>
+    </section>
+
+    <section class="card">
+      <h2>Change password</h2>
+      <form id="pw-form">
+        <label for="current">Current password</label>
+        <input type="password" id="current" autocomplete="current-password" />
+        <label for="new">New password (8+ characters)</label>
+        <input type="password" id="new" autocomplete="new-password" />
+        <button type="submit">Update password</button>
+      </form>
+      <p class="msg" id="msg" role="status"></p>
+    </section>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin · Meridian Bank</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="header"></header>
+
+  <main class="wrap">
+    <h1>Admin panel</h1>
+
+    <div class="stats">
+      <div class="stat"><div class="num" id="s-customers">–</div><div class="label">Customers</div></div>
+      <div class="stat"><div class="num" id="s-balance">–</div><div class="label">Total deposits held</div></div>
+      <div class="stat"><div class="num" id="s-tx">–</div><div class="label">Transactions</div></div>
+    </div>
+
+    <section class="card">
+      <h2>All accounts</h2>
+      <p class="msg" id="msg" role="status"></p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>Customer</th><th>Account</th><th>Balance</th><th>Status</th><th></th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

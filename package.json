@@ -1,0 +1,17 @@
+{
+  "name": "bank-system",
+  "version": "1.0.0",
+  "description": "Full stack banking system (educational simulation)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>History · Meridian Bank</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="header"></header>
+
+  <main class="wrap">
+    <div class="card-head">
+      <h1>Transaction history</h1>
+      <button class="ghost" id="export">Download CSV</button>
+    </div>
+
+    <div class="filters" id="filters"></div>
+
+    <section class="card">
+      <div id="list"></div>
+      <p class="msg" id="msg" role="status"></p>
+      <button class="ghost" id="more" hidden>Load more</button>
+    </section>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="history.js"></script>
+</body>
+</html>
